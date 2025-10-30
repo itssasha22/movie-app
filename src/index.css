@@ -1,0 +1,90 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #1c1f3a;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+.root {
+display: flex;
+  flex-direction: column;
+  
+}
+
+header {
+    background-color: beige;
+    display: flex;
+    padding: 1rem;
+    justify-content: flex-end;
+}
+
+.search {
+    background-color: transparent;
+    border:2px solid #1c1f3a;
+    border-radius: 50px;
+    color: #1c1f3a;
+    font-family: inherit;
+    font-size: 1.2rem;
+    padding: 0.5rem 1.5rem;
+}
+
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.movie {
+    background-color: beige;
+    border-radius: 3px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    position: relative;
+    margin: 1rem;
+    width: 300px;
+}
+
+.movie img {
+    max-width: 100%;
+}
+
+.movie .info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.movie.info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.movie-over {
+    background-color: white;
+    border-top-left-radius:3px ;
+    border-top-right-radius: 3px;
+    color:#1c1f3a ;
+    padding: 1rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    overflow: auto;
+    max-height: 100%;
+    transform: translateY(102%);
+    transition: transform 0.3s ease-in-out;
+
+}
+.movie:hover .movie-over {
+    transform: translateY(0%);
+    
+}
